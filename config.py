@@ -5,7 +5,7 @@ import pytz
 import jdatetime
 
 addresses = [
-"https://raw.githubusercontent.com/patterniha/Free-Configs/main/configs.txt",
+"https://raw.githubusercontent.com/IranUnlocked/Sub/refs/heads/main/Sub-IranUnlocked.txt",
 "https://telegram.me/s/filembad",
 "https://telegram.me/s/canfingV2rayNG",
 "https://telegram.me/s/Alpha_V2ray_Iran",
